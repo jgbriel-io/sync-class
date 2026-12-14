@@ -12,9 +12,20 @@
       "mcp__plugin_context-mode_context-mode__ctx_search",
       "mcp__plugin_context-mode_context-mode__ctx_execute",
       "mcp__plugin_context-mode_context-mode__ctx_execute_file"
+    ],
+    "deny": [
+      "mcp__playwright",
+      "Agent(impeccable-asset-producer)",
+      "Agent(impeccable-documenter)",
+      "Agent(impeccable-finish-reviewer)",
+      "Agent(impeccable-manual-edit-applier)",
+      "Agent(impeccable-motion-reviewer)"
     ]
   },
   "enabledPlugins": {
     "jgbriel-tcc@jgbriel": true
+  },
+  "skillOverrides": {
+    "impeccable": "off"
   }
 }
